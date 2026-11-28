@@ -1,29 +1,15 @@
 date,round,class,home,home_seed,home_record,home_power,home_trend,away,away_seed,away_record,away_power,away_trend,home_pts,away_pts,favorite,p_favorite,p_home,spread,region_champ_home
-2026-11-27,Quarterfinal,7A,Valdosta,1,11-1,53.6,Steady,Buford,9,12-0,52.9,Steady,30,28,Valdosta,0.567,0.567,2.4,False
-2026-11-27,Quarterfinal,7A,Newton,2,12-0,48.6,Steady,Colquitt County,7,9-3,38.6,Steady,37,25,Newton,0.795,0.795,11.7,False
-2026-11-27,Quarterfinal,7A,Carrollton,3,12-0,60.6,Steady,North Gwinnett,6,11-1,40.7,Steady,42,20,Carrollton,0.936,0.936,21.6,False
-2026-11-27,Quarterfinal,7A,Brookwood,4,11-1,45.5,Fire,Grayson,12,8-4,49.7,Fire,24,27,Grayson,0.573,0.427,2.6,False
-2026-11-27,Quarterfinal,6A,Thomas County Central,1,12-0,60.9,Steady,Creekside,8,11-1,57.6,Steady,33,28,Thomas County Central,0.637,0.637,5.0,False
-2026-11-27,Quarterfinal,6A,Lee County,2,11-1,52.6,Fire,Woodward Academy,23,8-4,24.7,Fire,39,9,Lee County,0.981,0.981,29.6,False
-2026-11-27,Quarterfinal,6A,Coffee,4,10-2,40.2,Steady,East Paulding,5,12-0,30.0,Up,29,17,Coffee,0.798,0.798,11.9,False
-2026-11-27,Quarterfinal,6A,Milton,6,11-1,35.2,Up,Gainesville,14,9-3,38.5,Up,28,30,Gainesville,0.543,0.457,1.5,False
-2026-11-27,Quarterfinal,5A,Blessed Trinity,1,12-0,35.2,Steady,Marist,9,10-2,32.6,Steady,25,21,Blessed Trinity,0.621,0.621,4.3,False
-2026-11-27,Quarterfinal,5A,Cartersville,2,12-0,51.7,Steady,"Central, Carroll",10,9-3,32.9,Up,41,21,Cartersville,0.927,0.927,20.5,False
-2026-11-27,Quarterfinal,5A,North Oconee,3,10-2,38.8,Steady,Benedictine,11,10-2,26.2,Steady,34,20,North Oconee,0.845,0.845,14.3,False
-2026-11-27,Quarterfinal,5A,Dalton,4,10-2,29.3,Up,Tucker,5,11-1,34.0,Fire,27,30,Tucker,0.584,0.416,3.0,False
-2026-11-27,Quarterfinal,4A,Peach County,1,12-0,42.2,Fire,"Douglass, Atlanta",9,10-2,28.2,Fire,38,22,Peach County,0.867,0.867,15.7,False
-2026-11-27,Quarterfinal,4A,Troup County,2,11-1,40.0,Up,Stephenson,7,11-1,30.8,Steady,34,23,Troup County,0.78,0.78,10.9,False
-2026-11-27,Quarterfinal,4A,Sandy Creek,4,12-0,40.7,Steady,Cairo,5,11-1,33.2,Up,32,23,Sandy Creek,0.742,0.742,9.2,False
-2026-11-27,Quarterfinal,4A,Dougherty,6,11-1,17.7,Steady,Mary Persons,14,8-4,21.4,Steady,26,28,Mary Persons,0.556,0.444,2.0,False
-2026-11-27,Quarterfinal,3A,Appling County,1,12-0,23.6,Up,Pierce County,8,10-2,24.0,Steady,27,26,Appling County,0.537,0.537,1.3,False
-2026-11-27,Quarterfinal,3A,Toombs County,2,11-1,43.5,Steady,KIPP Atlanta Collegiate,7,9-3,24.8,Steady,37,17,Toombs County,0.925,0.925,20.4,False
-2026-11-27,Quarterfinal,3A,Rockmart,4,10-2,27.1,Up,Columbia,5,10-2,28.6,Fire,29,28,Rockmart,0.506,0.506,0.2,False
-2026-11-27,Quarterfinal,3A,Northeast,11,10-2,25.3,Steady,Stephens County,14,9-3,12.5,Steady,34,19,Northeast,0.846,0.846,14.4,False
-2026-11-27,Quarterfinal,2A,Heard County,1,12-0,29.4,Up,Fitzgerald,9,9-3,22.7,Up,28,20,Heard County,0.722,0.722,8.3,False
-2026-11-27,Quarterfinal,2A,Bleckley County,3,11-1,29.2,Down,Bremen,6,11-1,22.6,Steady,32,23,Bleckley County,0.722,0.722,8.3,False
-2026-11-27,Quarterfinal,2A,Jeff Davis,5,11-1,23.8,Steady,Swainsboro,13,7-5,19.9,Fire,27,21,Jeff Davis,0.655,0.655,5.6,False
-2026-11-27,Quarterfinal,2A,Commerce,7,11-1,20.7,Up,Dodge County,18,7-5,16.6,Steady,32,26,Commerce,0.66,0.66,5.8,False
-2026-11-27,Quarterfinal,A,Lincoln County,1,10-2,17.5,Steady,Mitchell County,9,10-2,0.8,Steady,36,17,Lincoln County,0.905,0.905,18.5,False
-2026-11-27,Quarterfinal,A,Johnson County,2,12-0,20.1,Steady,Macon County,7,11-1,7.4,Fire,35,20,Johnson County,0.846,0.846,14.4,False
-2026-11-27,Quarterfinal,A,Taylor County,3,11-1,11.3,Steady,Emanuel County Institute,11,8-4,10.2,Up,29,26,Taylor County,0.579,0.579,2.8,False
-2026-11-27,Quarterfinal,A,Randolph-Clay,4,12-0,3.1,Steady,Bowdon,5,9-3,11.6,Ice,21,28,Bowdon,0.685,0.315,6.8,False
+2026-12-04,Semifinal,7A,Newton,2,13-0,48.2,Down,Carrollton,3,13-0,61.8,Steady,26,37,Carrollton,0.8,0.2,11.8,False
+2026-12-04,Semifinal,7A,Buford,9,13-0,54.6,Up,Grayson,12,9-4,50.1,Fire,27,21,Buford,0.671,0.671,6.2,False
+2026-12-04,Semifinal,6A,Thomas County Central,1,13-0,63.0,Steady,Coffee,4,11-2,39.9,Steady,36,11,Thomas County Central,0.962,0.962,24.8,False
+2026-12-04,Semifinal,6A,Lee County,2,12-1,51.8,Steady,Milton,6,12-1,36.7,Fire,37,20,Lee County,0.884,0.884,16.9,False
+2026-12-04,Semifinal,5A,Cartersville,2,13-0,51.7,Up,North Oconee,3,11-2,40.3,Fire,32,19,Cartersville,0.825,0.825,13.1,False
+2026-12-04,Semifinal,5A,Tucker,5,12-1,36.9,Fire,Marist,9,11-2,33.5,Steady,27,22,Tucker,0.642,0.642,5.1,False
+2026-12-04,Semifinal,4A,Troup County,2,12-1,41.3,Fire,Dougherty,6,12-1,19.7,Up,40,17,Troup County,0.952,0.952,23.4,False
+2026-12-04,Semifinal,4A,Sandy Creek,4,13-0,42.1,Fire,"Douglass, Atlanta",9,11-2,30.8,Fire,32,19,Sandy Creek,0.824,0.824,13.1,False
+2026-12-04,Semifinal,3A,Appling County,1,13-0,23.6,Steady,Columbia,5,11-2,29.3,Fire,24,28,Columbia,0.609,0.391,3.9,False
+2026-12-04,Semifinal,3A,KIPP Atlanta Collegiate,7,10-3,27.1,Up,Northeast,11,11-2,26.3,Up,27,24,KIPP Atlanta Collegiate,0.573,0.573,2.6,False
+2026-12-04,Semifinal,2A,Heard County,1,13-0,30.2,Steady,Swainsboro,13,8-5,20.6,Fire,32,21,Heard County,0.79,0.79,11.3,False
+2026-12-04,Semifinal,2A,Bleckley County,3,12-1,29.1,Steady,Commerce,7,12-1,20.2,Up,32,22,Bleckley County,0.775,0.775,10.6,False
+2026-12-04,Semifinal,A,Lincoln County,1,11-2,18.9,Steady,Bowdon,5,10-3,11.2,Steady,29,20,Lincoln County,0.748,0.748,9.4,False
+2026-12-04,Semifinal,A,Johnson County,2,13-0,22.0,Up,Emanuel County Institute,11,9-4,11.0,Fire,34,21,Johnson County,0.818,0.818,12.7,False

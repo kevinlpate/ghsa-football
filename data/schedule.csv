@@ -84,7 +84,8 @@ Appling County,2026-10-30,11,Regular season,Toombs County,True,Away,W,11,7,0.03,
 Appling County,2026-11-06,12,Regular season,Pierce County,True,Home,W,35,21,0.455,-1.6,final
 Appling County,2026-11-13,13,Round 1,Jackson,True,Home,W,41,10,0.947,23.3,final
 Appling County,2026-11-20,14,Round 2,Lamar County,True,Home,W,34,24,0.804,12.1,final
-Appling County,2026-11-27,15,Quarterfinal,Pierce County,True,Home,,27,26,0.537,,upcoming
+Appling County,2026-11-27,15,Quarterfinal,Pierce County,True,Home,W,21,13,0.538,1.3,final
+Appling County,2026-12-04,16,Semifinal,Columbia,True,Home,,24,28,0.391,,upcoming
 Aquinas,2026-08-21,1,Regular season,Glascock County,True,Away,W,37,12,0.952,35.2,final
 Aquinas,2026-08-28,2,Regular season,Washington-Wilkes,True,Home,W,28,14,0.762,13.6,final
 Aquinas,2026-09-04,3,Regular season,Lincoln County,True,Away,L,20,53,0.373,-5.6,final
@@ -96,6 +97,7 @@ Aquinas,2026-10-23,10,Regular season,Glenn Hills,True,Away,W,42,6,0.976,29.1,fin
 Aquinas,2026-10-30,11,Regular season,Jasper County,True,Home,W,35,14,0.361,-5.1,final
 Aquinas,2026-11-06,12,Regular season,Josey,True,Away,W,48,7,1.0,57.6,final
 Aquinas,2026-11-20,14,Round 2,Kings Ridge,True,Home,W,33,14,0.818,13.0,final
+Aquinas,2026-11-27,15,Quarterfinal,Christian Heritage,True,Home,W,44,28,0.655,5.7,final
 Arabia Mountain,2026-08-21,1,Regular season,Redan,True,Home,W,42,6,0.486,-0.7,final
 Arabia Mountain,2026-08-28,2,Regular season,Chamblee,True,Away,L,8,15,0.568,3.3,final
 Arabia Mountain,2026-09-03,3,Regular season,Eastside,True,Home,L,18,45,0.125,-20.0,final
@@ -247,7 +249,7 @@ Benedictine,2026-10-29,11,Regular season,Groves,True,Home,W,49,6,1.0,71.7,final
 Benedictine,2026-11-06,12,Regular season,Ware County,True,Away,L,17,31,0.406,-3.4,final
 Benedictine,2026-11-13,13,Round 1,Whitewater,True,Home,W,35,10,0.821,13.2,final
 Benedictine,2026-11-20,14,Round 2,Jefferson,True,Away,W,27,24,0.307,-7.2,final
-Benedictine,2026-11-27,15,Quarterfinal,North Oconee,True,Away,,20,34,0.155,,upcoming
+Benedictine,2026-11-27,15,Quarterfinal,North Oconee,True,Away,L,7,45,0.154,-14.3,final
 Berkmar,2026-08-21,1,Regular season,Meadowcreek,True,Home,L,14,17,0.49,-0.5,final
 Berkmar,2026-08-28,2,Regular season,South Cobb,True,Home,L,20,52,0.259,-12.3,final
 Berkmar,2026-09-04,3,Regular season,Northview,True,Home,L,12,20,0.603,4.6,final
@@ -281,7 +283,8 @@ Bleckley County,2026-10-23,10,Regular season,Vidalia,True,Home,W,49,13,0.992,35.
 Bleckley County,2026-10-30,11,Regular season,East Laurens,True,Away,W,21,14,0.99,33.5,final
 Bleckley County,2026-11-13,13,Round 1,Jefferson County,True,Home,W,59,14,1.0,52.5,final
 Bleckley County,2026-11-20,14,Round 2,Pepperell,True,Home,W,49,9,0.995,36.4,final
-Bleckley County,2026-11-27,15,Quarterfinal,Bremen,True,Home,,32,23,0.722,,upcoming
+Bleckley County,2026-11-27,15,Quarterfinal,Bremen,True,Home,W,28,23,0.722,8.3,final
+Bleckley County,2026-12-04,16,Semifinal,Commerce,True,Home,,32,22,0.775,,upcoming
 Blessed Trinity,2026-08-20,1,Regular season,Decatur,True,Home,W,44,0,0.897,26.7,final
 Blessed Trinity,2026-08-28,2,Regular season,Milton,True,Home,W,21,20,0.647,7.2,final
 Blessed Trinity,2026-09-04,3,Regular season,Hebron Christian,True,Away,W,37,20,0.564,2.8,final
@@ -294,7 +297,7 @@ Blessed Trinity,2026-10-30,11,Regular season,Chattahoochee,True,Home,W,70,7,1.0,
 Blessed Trinity,2026-11-06,12,Regular season,Cambridge,True,Home,W,35,17,0.98,29.3,final
 Blessed Trinity,2026-11-13,13,Round 1,M. L. King,True,Home,W,41,14,0.967,26.3,final
 Blessed Trinity,2026-11-20,14,Round 2,Lithonia,True,Home,W,19,0,0.761,10.1,final
-Blessed Trinity,2026-11-27,15,Quarterfinal,Marist,True,Home,,25,21,0.621,,upcoming
+Blessed Trinity,2026-11-27,15,Quarterfinal,Marist,True,Home,L,17,24,0.621,4.3,final
 Bowdon,2026-08-21,1,Regular season,Bremen,True,Away,L,19,38,0.83,20.2,final
 Bowdon,2026-08-28,2,Regular season,Callaway,True,Home,W,32,3,0.491,-0.4,final
 Bowdon,2026-09-04,3,Regular season,Lamar County,True,Away,L,7,20,0.816,15.8,final
@@ -307,7 +310,8 @@ Bowdon,2026-10-30,11,Regular season,Manchester,True,Away,W,47,20,0.978,29.3,fina
 Bowdon,2026-11-06,12,Regular season,Greenville,True,Away,W,41,6,1.0,68.3,final
 Bowdon,2026-11-13,13,Round 1,Manchester,True,Home,W,38,7,0.982,29.7,final
 Bowdon,2026-11-20,14,Round 2,Charlton County,True,Home,W,29,28,0.825,13.4,final
-Bowdon,2026-11-27,15,Quarterfinal,Randolph-Clay,True,Away,,28,21,0.685,,upcoming
+Bowdon,2026-11-27,15,Quarterfinal,Randolph-Clay,True,Away,W,17,14,0.686,6.8,final
+Bowdon,2026-12-04,16,Semifinal,Lincoln County,True,Away,,20,29,0.252,,upcoming
 Bradwell Institute,2026-08-21,1,Regular season,New Hampstead,True,Home,W,47,34,0.386,-6.1,final
 Bradwell Institute,2026-08-28,2,Regular season,Wayne County,True,Home,W,65,14,0.651,7.4,final
 Bradwell Institute,2026-09-04,3,Regular season,Valdosta,True,Away,L,13,56,0.022,-35.0,final
@@ -342,7 +346,7 @@ Bremen,2026-10-30,11,Regular season,Coosa,True,Home,W,52,0,1.0,48.2,final
 Bremen,2026-11-06,12,Regular season,Darlington,True,Away,W,56,27,0.951,23.7,final
 Bremen,2026-11-13,13,Round 1,Washington,True,Home,W,52,13,1.0,50.3,final
 Bremen,2026-11-20,14,Round 2,ACE Charter,True,Home,W,41,7,0.912,19.3,final
-Bremen,2026-11-27,15,Quarterfinal,Bleckley County,True,Away,,23,32,0.278,,upcoming
+Bremen,2026-11-27,15,Quarterfinal,Bleckley County,True,Away,L,23,28,0.278,-8.3,final
 Brooks County,2026-08-21,1,Regular season,Worth County,True,Away,L,35,49,0.241,-14.9,final
 Brooks County,2026-08-28,2,Regular season,Pierce County,True,Home,L,26,47,0.431,-3.5,final
 Brooks County,2026-09-04,3,Regular season,Crisp County,True,Away,L,32,49,0.203,-15.2,final
@@ -366,7 +370,7 @@ Brookwood,2026-10-30,11,Regular season,Berkmar,True,Away,W,53,0,1.0,75.6,final
 Brookwood,2026-11-06,12,Regular season,Peachtree Ridge,True,Home,W,51,3,0.953,24.0,final
 Brookwood,2026-11-13,13,Round 1,Norcross,True,Home,W,49,0,0.99,32.8,final
 Brookwood,2026-11-20,14,Round 2,Richmond Hill,True,Home,W,38,3,0.937,21.8,final
-Brookwood,2026-11-27,15,Quarterfinal,Grayson,True,Home,,24,27,0.427,,upcoming
+Brookwood,2026-11-27,15,Quarterfinal,Grayson,True,Home,L,33,39,0.428,-2.6,final
 Brunswick,2026-08-21,1,Regular season,Camden County,True,Home,L,21,35,0.634,7.3,final
 Brunswick,2026-08-28,2,Regular season,Groves,True,Home,W,63,0,0.995,49.6,final
 Brunswick,2026-09-11,4,Regular season,Grayson,True,Home,L,31,44,0.091,-22.6,final
@@ -399,7 +403,8 @@ Buford,2026-10-30,11,Regular season,Discovery,True,Home,W,67,0,1.0,75.2,final
 Buford,2026-11-06,12,Regular season,Central Gwinnett,True,Home,W,57,0,1.0,57.5,final
 Buford,2026-11-13,13,Round 1,Marietta,True,Home,W,30,6,0.969,27.2,final
 Buford,2026-11-20,14,Round 2,Archer,True,Home,W,42,6,0.975,27.8,final
-Buford,2026-11-27,15,Quarterfinal,Valdosta,True,Away,,28,30,0.433,,upcoming
+Buford,2026-11-27,15,Quarterfinal,Valdosta,True,Away,W,26,9,0.433,-2.4,final
+Buford,2026-12-04,16,Semifinal,Grayson,True,Home,,27,21,0.671,,upcoming
 Burke County,2026-08-21,1,Regular season,Greenbrier,True,Away,W,30,14,0.836,20.7,final
 Burke County,2026-08-28,2,Regular season,Statesboro,True,Away,L,22,29,0.307,-9.6,final
 Burke County,2026-09-04,3,Regular season,Southeast Bulloch,True,Home,W,30,7,0.826,16.0,final
@@ -433,7 +438,7 @@ Cairo,2026-10-30,11,Regular season,Columbus,True,Away,W,75,0,0.999,47.4,final
 Cairo,2026-11-06,12,Regular season,Bainbridge,True,Home,W,46,14,0.974,27.8,final
 Cairo,2026-11-13,13,Round 1,Bainbridge,True,Home,W,39,7,0.977,28.1,final
 Cairo,2026-11-20,14,Round 2,Northwest Whitfield,True,Home,W,57,8,0.921,20.2,final
-Cairo,2026-11-27,15,Quarterfinal,Sandy Creek,True,Away,,23,32,0.258,,upcoming
+Cairo,2026-11-27,15,Quarterfinal,Sandy Creek,True,Away,L,0,26,0.258,-9.2,final
 Calhoun,2026-08-21,1,Regular season,Jefferson,True,Home,W,21,19,0.5,0.0,final
 Calhoun,2026-08-28,2,Regular season,Greater Atlanta Christian,True,Home,L,17,24,0.778,14.6,final
 Calhoun,2026-09-04,3,Regular season,Troup County,True,Away,L,0,42,0.197,-15.0,final
@@ -524,7 +529,8 @@ Carrollton,2026-10-23,10,Regular season,Westlake,True,Away,W,66,27,0.914,20.2,fi
 Carrollton,2026-10-30,11,Regular season,East Coweta,True,Home,W,48,17,0.975,28.6,final
 Carrollton,2026-11-13,13,Round 1,North Forsyth,True,Home,W,55,7,0.999,44.3,final
 Carrollton,2026-11-20,14,Round 2,Parkview,True,Home,W,41,33,0.988,32.3,final
-Carrollton,2026-11-27,15,Quarterfinal,North Gwinnett,True,Home,,42,20,0.936,,upcoming
+Carrollton,2026-11-27,15,Quarterfinal,North Gwinnett,True,Home,W,42,7,0.937,21.6,final
+Carrollton,2026-12-04,16,Semifinal,Newton,True,Away,,37,26,0.8,,upcoming
 Cartersville,2026-08-21,1,Regular season,"Mt. Zion, Jonesboro",True,Home,W,49,14,0.96,37.0,final
 Cartersville,2026-08-21,1,Regular season,Hiram,True,Away,W,48,0,0.954,35.6,final
 Cartersville,2026-09-04,3,Regular season,Woodstock,True,Away,W,54,0,0.925,25.1,final
@@ -537,7 +543,8 @@ Cartersville,2026-10-30,11,Regular season,Dalton,True,Home,W,53,14,0.939,22.4,fi
 Cartersville,2026-11-06,12,Regular season,"Woodland, Cartersville",True,Away,W,69,6,1.0,62.4,final
 Cartersville,2026-11-13,13,Round 1,Perry,True,Home,W,42,3,0.985,31.0,final
 Cartersville,2026-11-20,14,Round 2,Stockbridge,True,Home,W,42,6,0.981,29.7,final
-Cartersville,2026-11-27,15,Quarterfinal,"Central, Carroll",True,Home,,41,21,0.927,,upcoming
+Cartersville,2026-11-27,15,Quarterfinal,"Central, Carroll",True,Home,W,53,28,0.927,20.5,final
+Cartersville,2026-12-04,16,Semifinal,North Oconee,True,Home,,32,19,0.825,,upcoming
 "Carver, Atlanta",2026-08-21,1,Regular season,Hebron Christian,True,Neutral,L,16,43,0.261,-13.5,final
 "Carver, Atlanta",2026-08-28,2,Regular season,Southwest DeKalb,True,Home,L,0,34,0.656,7.6,final
 "Carver, Atlanta",2026-09-03,3,Regular season,Grovetown,True,Home,W,9,7,0.622,5.4,final
@@ -637,7 +644,7 @@ Central Gwinnett,2026-11-06,12,Regular season,Buford,True,Away,L,0,57,0.0,-57.5,
 "Central, Carroll",2026-11-06,12,Regular season,Griffin,True,Home,W,45,8,0.941,22.4,final
 "Central, Carroll",2026-11-13,13,Round 1,Jonesboro,True,Home,W,49,12,0.961,25.1,final
 "Central, Carroll",2026-11-20,14,Round 2,Cass,True,Away,W,31,14,0.875,16.4,final
-"Central, Carroll",2026-11-27,15,Quarterfinal,Cartersville,True,Away,,21,41,0.073,,upcoming
+"Central, Carroll",2026-11-27,15,Quarterfinal,Cartersville,True,Away,L,28,53,0.073,-20.5,final
 "Central, Macon",2026-08-21,1,Regular season,Greenville,True,Neutral,W,30,0,0.387,-6.1,final
 "Central, Macon",2026-08-28,2,Regular season,Jordan,True,Home,W,42,0,0.919,26.6,final
 "Central, Macon",2026-09-11,4,Regular season,Brookstone School,False,Away,L,0,58,,,final
@@ -762,6 +769,7 @@ Christian Heritage,2026-10-30,11,Regular season,Lakeview-Ft. Oglethorpe,True,Hom
 Christian Heritage,2026-11-05,12,Regular season,Chattooga,True,Home,W,52,21,0.993,35.4,final
 Christian Heritage,2026-11-13,13,Round 1,Pace Academy,True,Home,W,42,14,0.853,15.1,final
 Christian Heritage,2026-11-20,14,Round 2,Wesleyan,True,Home,W,24,21,0.356,-5.2,final
+Christian Heritage,2026-11-27,15,Quarterfinal,Aquinas,True,Away,L,28,44,0.345,-5.7,final
 Clarke Central,2026-08-19,1,Regular season,Pebblebrook,True,Neutral,W,34,0,0.678,9.8,final
 Clarke Central,2026-08-28,2,Regular season,Oconee County,True,Home,W,22,3,0.497,-0.1,final
 Clarke Central,2026-09-04,3,Regular season,North Oconee,True,Away,L,10,17,0.129,-19.3,final
@@ -829,7 +837,8 @@ Coffee,2026-10-30,11,Regular season,Thomas County Central,True,Away,L,7,26,0.041
 Coffee,2026-11-06,12,Regular season,Veterans,True,Away,W,42,8,0.991,34.4,final
 Coffee,2026-11-13,13,Round 1,Tift County,True,Home,W,12,0,0.97,26.7,final
 Coffee,2026-11-20,14,Round 2,Newnan,True,Home,W,36,9,0.855,15.2,final
-Coffee,2026-11-27,15,Quarterfinal,East Paulding,True,Home,,29,17,0.798,,upcoming
+Coffee,2026-11-27,15,Quarterfinal,East Paulding,True,Home,W,21,14,0.799,11.9,final
+Coffee,2026-12-04,16,Semifinal,Thomas County Central,True,Away,,11,36,0.038,,upcoming
 Collins Hill,2026-08-21,1,Regular season,Hillgrove,True,Away,L,21,27,0.36,-7.6,final
 Collins Hill,2026-08-28,2,Regular season,North Gwinnett,True,Home,L,0,40,0.141,-20.3,final
 Collins Hill,2026-09-04,3,Regular season,Parkview,True,Away,L,7,34,0.539,1.7,final
@@ -853,7 +862,7 @@ Colquitt County,2026-10-30,11,Regular season,Camden County,True,Away,W,43,15,0.8
 Colquitt County,2026-11-06,12,Regular season,Lowndes,True,Home,W,23,20,0.402,-3.6,final
 Colquitt County,2026-11-13,13,Round 1,Lambert,True,Home,W,52,26,0.961,25.5,final
 Colquitt County,2026-11-20,14,Round 2,McEachern,True,Home,W,27,24,0.65,5.5,final
-Colquitt County,2026-11-27,15,Quarterfinal,Newton,True,Away,,25,37,0.205,,upcoming
+Colquitt County,2026-11-27,15,Quarterfinal,Newton,True,Away,L,37,41,0.204,-11.7,final
 Columbia,2026-08-22,1,Regular season,Tucker,True,Home,L,26,35,0.401,-5.3,final
 Columbia,2026-08-28,2,Regular season,Carrollton,True,Away,L,6,61,0.003,-52.9,final
 Columbia,2026-09-04,3,Regular season,New Manchester,True,Home,W,21,10,0.359,-6.3,final
@@ -866,7 +875,8 @@ Columbia,2026-10-30,11,Regular season,Redan,True,Home,W,73,0,1.0,68.2,final
 Columbia,2026-11-06,12,Regular season,McNair,True,Home,W,55,0,0.998,42.4,final
 Columbia,2026-11-13,13,Round 1,Beach,True,Home,W,56,0,0.993,35.6,final
 Columbia,2026-11-20,14,Round 2,Lumpkin County,True,Home,W,63,14,0.9,18.3,final
-Columbia,2026-11-27,15,Quarterfinal,Rockmart,True,Away,,28,29,0.494,,upcoming
+Columbia,2026-11-27,15,Quarterfinal,Rockmart,True,Away,W,39,34,0.494,-0.2,final
+Columbia,2026-12-04,16,Semifinal,Appling County,True,Away,,28,24,0.609,,upcoming
 Columbus,2026-08-21,1,Regular season,Jordan,True,Away,W,44,0,0.975,41.3,final
 Columbus,2026-08-28,2,Regular season,Marion County,True,Away,W,21,20,0.843,19.2,final
 Columbus,2026-09-04,3,Regular season,Westover,True,Home,L,8,49,0.092,-23.2,final
@@ -889,7 +899,8 @@ Commerce,2026-10-30,11,Regular season,Athens Academy,True,Home,W,49,20,0.983,31.
 Commerce,2026-11-06,12,Regular season,Providence Christian,True,Away,W,46,36,0.972,27.5,final
 Commerce,2026-11-13,13,Round 1,Gordon Lee,True,Home,W,49,0,0.959,24.9,final
 Commerce,2026-11-20,14,Round 2,Model,True,Home,W,38,13,0.789,11.4,final
-Commerce,2026-11-27,15,Quarterfinal,Dodge County,True,Home,,32,26,0.66,,upcoming
+Commerce,2026-11-27,15,Quarterfinal,Dodge County,True,Home,W,43,40,0.659,5.8,final
+Commerce,2026-12-04,16,Semifinal,Bleckley County,True,Away,,22,32,0.225,,upcoming
 Cook,2026-08-21,1,Regular season,Swainsboro,True,Away,W,36,35,0.281,-12.3,final
 Cook,2026-08-28,2,Regular season,Bleckley County,True,Away,L,19,34,0.114,-22.9,final
 Cook,2026-09-04,3,Regular season,Colquitt County,True,Away,L,6,38,0.083,-24.4,final
@@ -934,7 +945,7 @@ Creekside,2026-11-02,12,Regular season,"Northside, Columbus",True,Home,W,58,6,1.
 Creekside,2026-11-06,12,Regular season,Woodward Academy,True,Home,W,56,21,0.996,38.6,final
 Creekside,2026-11-13,13,Round 1,Shiloh,True,Home,W,69,7,1.0,53.9,final
 Creekside,2026-11-20,14,Round 2,Clarke Central,True,Home,W,48,0,0.997,40.2,final
-Creekside,2026-11-27,15,Quarterfinal,Thomas County Central,True,Away,,28,33,0.363,,upcoming
+Creekside,2026-11-27,15,Quarterfinal,Thomas County Central,True,Away,L,14,48,0.362,-5.0,final
 Creekview,2026-08-21,1,Regular season,Forsyth Central,True,Away,W,33,0,0.858,22.7,final
 Creekview,2026-08-28,2,Regular season,North Springs,True,Home,W,57,12,0.91,25.6,final
 Creekview,2026-09-04,3,Regular season,Cass,True,Away,L,21,27,0.229,-12.9,final
@@ -1010,7 +1021,7 @@ Dalton,2026-10-30,11,Regular season,Cartersville,True,Away,L,14,53,0.061,-22.4,f
 Dalton,2026-11-06,12,Regular season,Cass,True,Away,W,38,14,0.757,10.0,final
 Dalton,2026-11-13,13,Round 1,Griffin,True,Home,W,52,19,0.921,20.3,final
 Dalton,2026-11-20,14,Round 2,Ware County,True,Home,W,27,21,0.522,0.8,final
-Dalton,2026-11-27,15,Quarterfinal,Tucker,True,Home,,27,30,0.416,,upcoming
+Dalton,2026-11-27,15,Quarterfinal,Tucker,True,Home,L,14,55,0.415,-3.0,final
 Darlington,2026-08-21,1,Regular season,Christian Heritage,True,Away,L,28,37,0.33,-9.3,final
 Darlington,2026-08-28,2,Regular season,Mt. Paran Christian,True,Away,W,27,0,0.469,-1.6,final
 Darlington,2026-09-11,4,Regular season,Sonoraville,True,Home,W,48,6,0.539,1.7,final
@@ -1076,7 +1087,7 @@ Dodge County,2026-10-30,11,Regular season,Swainsboro,True,Home,L,13,52,0.737,9.2
 Dodge County,2026-11-06,12,Regular season,ACE Charter,True,Away,W,35,25,0.775,10.8,final
 Dodge County,2026-11-13,13,Round 1,Berrien,True,Away,W,41,22,0.776,10.8,final
 Dodge County,2026-11-20,14,Round 2,Thomasville,True,Away,W,35,31,0.293,-7.7,final
-Dodge County,2026-11-27,15,Quarterfinal,Commerce,True,Away,,26,32,0.34,,upcoming
+Dodge County,2026-11-27,15,Quarterfinal,Commerce,True,Away,L,40,43,0.341,-5.8,final
 Dooly County,2026-08-21,1,Regular season,Macon County,True,Away,L,0,36,0.275,-12.7,final
 Dooly County,2026-08-28,2,Regular season,Crisp County,True,Home,L,0,50,0.033,-37.1,final
 Dooly County,2026-09-11,4,Regular season,Pelham,True,Home,W,26,14,0.645,6.4,final
@@ -1099,7 +1110,8 @@ Dougherty,2026-10-30,11,Regular season,Westover,True,Home,W,31,8,0.629,4.7,final
 Dougherty,2026-11-06,12,Regular season,Hardaway,True,Away,W,62,0,1.0,48.6,final
 Dougherty,2026-11-13,13,Round 1,Gilmer,True,Home,W,42,25,0.899,18.4,final
 Dougherty,2026-11-20,14,Round 2,Hampton,True,Home,W,27,26,0.605,3.8,final
-Dougherty,2026-11-27,15,Quarterfinal,Mary Persons,True,Home,,26,28,0.444,,upcoming
+Dougherty,2026-11-27,15,Quarterfinal,Mary Persons,True,Home,W,56,28,0.444,-2.0,final
+Dougherty,2026-12-04,16,Semifinal,Troup County,True,Away,,17,40,0.048,,upcoming
 Douglas County,2026-08-22,1,Regular season,Newton,True,Neutral,L,27,34,0.542,2.3,final
 Douglas County,2026-08-28,2,Regular season,Sandy Creek,True,Home,L,0,21,0.314,-9.2,final
 Douglas County,2026-09-04,3,Regular season,"Douglass, Atlanta",True,Home,L (forfeit),0,1,0.603,4.6,final
@@ -1122,7 +1134,8 @@ Douglas County,2026-11-06,12,Regular season,Westlake,True,Away,L,28,35,0.38,-4.4
 "Douglass, Atlanta",2026-11-06,12,Regular season,North Springs,True,Away,W,52,20,0.997,39.9,final
 "Douglass, Atlanta",2026-11-13,13,Round 1,Spalding,True,Home,W,60,6,0.935,21.8,final
 "Douglass, Atlanta",2026-11-20,14,Round 2,Baldwin,True,Away,W,50,13,0.647,5.4,final
-"Douglass, Atlanta",2026-11-27,15,Quarterfinal,Peach County,True,Away,,22,38,0.133,,upcoming
+"Douglass, Atlanta",2026-11-27,15,Quarterfinal,Peach County,True,Away,W,33,17,0.133,-15.7,final
+"Douglass, Atlanta",2026-12-04,16,Semifinal,Sandy Creek,True,Away,,19,32,0.176,,upcoming
 Drew,2026-08-20,1,Regular season,Riverdale,True,Away,W,33,12,0.304,-10.9,final
 Drew,2026-08-28,2,Regular season,Northview,True,Away,W,26,7,0.756,13.2,final
 Drew,2026-09-03,3,Regular season,M. L. King,True,Home,L,20,59,0.135,-19.4,final
@@ -1285,7 +1298,7 @@ East Paulding,2026-10-30,11,Regular season,South Paulding,True,Home,W,48,14,0.99
 East Paulding,2026-11-06,12,Regular season,South Cobb,True,Away,W,56,0,0.982,30.0,final
 East Paulding,2026-11-13,13,Round 1,Loganville,True,Home,W,48,20,0.993,35.7,final
 East Paulding,2026-11-20,14,Round 2,Bradwell Institute,True,Home,W,42,14,0.865,15.7,final
-East Paulding,2026-11-27,15,Quarterfinal,Coffee,True,Away,,17,29,0.202,,upcoming
+East Paulding,2026-11-27,15,Quarterfinal,Coffee,True,Away,L,14,21,0.201,-11.9,final
 Eastside,2026-08-21,1,Regular season,Seckinger,True,Home,W,41,21,0.765,15.3,final
 Eastside,2026-08-28,2,Regular season,Morgan County,True,Home,L,10,24,0.474,-1.2,final
 Eastside,2026-09-03,3,Regular season,Arabia Mountain,True,Away,W,45,18,0.875,20.0,final
@@ -1330,7 +1343,8 @@ Emanuel County Institute,2026-10-23,10,Regular season,Montgomery County,True,Awa
 Emanuel County Institute,2026-10-30,11,Regular season,Portal,True,Home,W,36,28,0.894,18.1,final
 Emanuel County Institute,2026-11-13,13,Round 1,Montgomery County,True,Home,W,36,0,0.969,26.3,final
 Emanuel County Institute,2026-11-20,14,Round 2,Washington-Wilkes,True,Away,W,56,27,0.542,1.5,final
-Emanuel County Institute,2026-11-27,15,Quarterfinal,Taylor County,True,Away,,26,29,0.421,,upcoming
+Emanuel County Institute,2026-11-27,15,Quarterfinal,Taylor County,True,Away,W,27,20,0.42,-2.8,final
+Emanuel County Institute,2026-12-04,16,Semifinal,Johnson County,True,Away,,21,34,0.182,,upcoming
 Etowah,2026-08-21,1,Regular season,Woodstock,True,Away,W,36,35,0.382,-6.3,final
 Etowah,2026-08-28,2,Regular season,River Ridge,True,Away,W,41,7,0.262,-12.1,final
 Etowah,2026-09-04,3,Regular season,Roswell,True,Home,L,17,52,0.327,-7.9,final
@@ -1396,7 +1410,7 @@ Fitzgerald,2026-10-23,10,Regular season,Berrien,True,Home,W,47,7,0.853,15.3,fina
 Fitzgerald,2026-10-30,11,Regular season,Brooks County,True,Away,W,30,0,0.865,15.8,final
 Fitzgerald,2026-11-13,13,Round 1,Rabun County,True,Home,W,24,3,0.952,23.9,final
 Fitzgerald,2026-11-20,14,Round 2,Social Circle,True,Away,W,35,0,0.878,16.7,final
-Fitzgerald,2026-11-27,15,Quarterfinal,Heard County,True,Away,,20,28,0.278,,upcoming
+Fitzgerald,2026-11-27,15,Quarterfinal,Heard County,True,Away,L,26,48,0.277,-8.3,final
 Flowery Branch,2026-08-21,1,Regular season,Cass,True,Home,L,27,46,0.396,-5.6,final
 Flowery Branch,2026-08-28,2,Regular season,Cherokee Bluff,True,Away,W,10,9,0.613,5.5,final
 Flowery Branch,2026-09-04,3,Regular season,Gilmer,True,Away,W,28,21,0.561,2.7,final
@@ -1450,7 +1464,7 @@ Gainesville,2026-10-23,10,Regular season,Milton,True,Home,L,46,49,0.563,2.3,fina
 Gainesville,2026-10-30,11,Regular season,Lanier,True,Away,W,29,14,0.968,26.9,final
 Gainesville,2026-11-13,13,Round 1,Lassiter,True,Home,W,59,10,0.791,11.7,final
 Gainesville,2026-11-20,14,Round 2,Jackson County,True,Away,W,35,21,0.408,-3.3,final
-Gainesville,2026-11-27,15,Quarterfinal,Milton,True,Away,,30,28,0.543,,upcoming
+Gainesville,2026-11-27,15,Quarterfinal,Milton,True,Away,L,30,49,0.543,1.5,final
 Georgia Military College,2026-08-28,2,Regular season,Crawford County,True,Away,W,49,12,0.599,5.1,final
 Georgia Military College,2026-09-04,3,Regular season,McIntosh County Academy,True,Home,L,0,19,0.581,3.9,final
 Georgia Military College,2026-09-11,4,Regular season,Glenn Hills,True,Home,W,12,6,0.755,11.9,final
@@ -1536,7 +1550,8 @@ Grayson,2026-10-23,10,Regular season,South Gwinnett,True,Home,W,52,0,0.855,15.6,
 Grayson,2026-11-06,12,Regular season,Rockdale County,True,Home,W,52,10,0.995,37.6,final
 Grayson,2026-11-13,13,Round 1,Camden County,True,Home,W,49,0,0.97,27.3,final
 Grayson,2026-11-20,14,Round 2,Lowndes,True,Away,W,42,14,0.576,2.7,final
-Grayson,2026-11-27,15,Quarterfinal,Brookwood,True,Away,,27,24,0.573,,upcoming
+Grayson,2026-11-27,15,Quarterfinal,Brookwood,True,Away,W,39,33,0.572,2.6,final
+Grayson,2026-12-04,16,Semifinal,Buford,True,Away,,21,27,0.329,,upcoming
 Greater Atlanta Christian,2026-08-21,1,Regular season,North Hall,True,Home,W,28,21,0.19,-18.5,final
 Greater Atlanta Christian,2026-08-28,2,Regular season,Calhoun,True,Away,W,24,17,0.222,-14.6,final
 Greater Atlanta Christian,2026-09-11,4,Regular season,Prince Avenue Christian,True,Away,L,15,38,0.338,-7.5,final
@@ -1742,7 +1757,8 @@ Heard County,2026-10-30,11,Regular season,"Mt. Zion, Carroll",True,Home,W,50,9,1
 Heard County,2026-11-06,12,Regular season,Model,True,Home,W,45,0,0.898,18.2,final
 Heard County,2026-11-13,13,Round 1,Bacon County,True,Home,W,49,14,0.997,39.4,final
 Heard County,2026-11-20,14,Round 2,Cook,True,Home,W,35,10,0.918,19.8,final
-Heard County,2026-11-27,15,Quarterfinal,Fitzgerald,True,Home,,28,20,0.722,,upcoming
+Heard County,2026-11-27,15,Quarterfinal,Fitzgerald,True,Home,W,48,26,0.723,8.3,final
+Heard County,2026-12-04,16,Semifinal,Swainsboro,True,Home,,32,21,0.79,,upcoming
 Hebron Christian,2026-08-21,1,Regular season,"Carver, Atlanta",True,Neutral,W,43,16,0.739,13.5,final
 Hebron Christian,2026-08-28,2,Regular season,Benedictine,True,Away,L,17,48,0.841,19.0,final
 Hebron Christian,2026-09-04,3,Regular season,Blessed Trinity,True,Home,L,20,37,0.436,-2.8,final
@@ -1821,6 +1837,7 @@ Holy Innocents,2026-10-09,8,Regular season,Wesleyan,True,Home,W,42,7,0.875,17.0,
 Holy Innocents,2026-10-23,10,Regular season,KIPP Atlanta Collegiate,True,Home,W,13,12,0.647,5.5,final
 Holy Innocents,2026-11-06,12,Regular season,North Cobb Christian,True,Away,W,28,21,0.89,17.5,final
 Holy Innocents,2026-11-20,14,Round 2,Hebron Christian,True,Home,W,21,11,0.786,11.3,final
+Holy Innocents,2026-11-27,15,Quarterfinal,Whitefield Academy,True,Home,W,44,37,0.818,12.8,final
 Houston County,2026-08-21,1,Regular season,West Forsyth,True,Neutral,W,38,14,0.696,10.9,final
 Houston County,2026-09-04,3,Regular season,Jones County,True,Home,W,45,14,0.95,29.9,final
 Houston County,2026-09-11,4,Regular season,"Central, Carroll",True,Away,L,66,73,0.609,4.7,final
@@ -1931,7 +1948,7 @@ Jeff Davis,2026-10-30,11,Regular season,Berrien,True,Away,W,41,20,0.926,20.9,fin
 Jeff Davis,2026-11-06,12,Regular season,Brooks County,True,Home,W,28,0,0.956,24.4,final
 Jeff Davis,2026-11-13,13,Round 1,East Laurens,True,Home,W,14,13,0.974,27.8,final
 Jeff Davis,2026-11-20,14,Round 2,Laney,True,Home,W,37,12,0.823,13.2,final
-Jeff Davis,2026-11-27,15,Quarterfinal,Swainsboro,True,Home,,27,21,0.655,,upcoming
+Jeff Davis,2026-11-27,15,Quarterfinal,Swainsboro,True,Home,L,7,14,0.654,5.6,final
 Jefferson,2026-08-21,1,Regular season,Calhoun,True,Away,L,19,21,0.5,-0.0,final
 Jefferson,2026-08-28,2,Regular season,Westside (SC),False,Home,W,41,21,,,final
 Jefferson,2026-09-04,3,Regular season,Peach County,True,Away,L,23,30,0.259,-11.7,final
@@ -1998,7 +2015,8 @@ Johnson County,2026-10-30,11,Regular season,Georgia Military College,True,Home,W
 Johnson County,2026-11-06,12,Regular season,Jenkins County,True,Away,W,42,7,0.968,26.5,final
 Johnson County,2026-11-13,13,Round 1,Greene County,True,Home,W,48,0,0.998,41.9,final
 Johnson County,2026-11-20,14,Round 2,Clinch County,True,Home,W,27,24,0.853,14.9,final
-Johnson County,2026-11-27,15,Quarterfinal,Macon County,True,Home,,35,20,0.846,,upcoming
+Johnson County,2026-11-27,15,Quarterfinal,Macon County,True,Home,W,55,14,0.846,14.4,final
+Johnson County,2026-12-04,16,Semifinal,Emanuel County Institute,True,Home,,34,21,0.818,,upcoming
 "Johnson, Gainesville",2026-08-21,1,Regular season,Kings Academy,False,Home,L,21,47,,,final
 "Johnson, Gainesville",2026-08-28,2,Regular season,Riverside Preparatory Academy,False,Away,L,6,18,,,final
 "Johnson, Gainesville",2026-09-04,3,Regular season,East Hall,True,Away,L,8,49,0.064,-29.5,final
@@ -2073,7 +2091,8 @@ KIPP Atlanta Collegiate,2026-10-31,11,Regular season,Wesleyan,True,Home,L,7,14,0
 KIPP Atlanta Collegiate,2026-11-06,12,Regular season,Haralson County,True,Away,W,35,0,0.974,28.0,final
 KIPP Atlanta Collegiate,2026-11-13,13,Round 1,Haralson County,True,Home,W,56,3,0.989,32.3,final
 KIPP Atlanta Collegiate,2026-11-20,14,Round 2,Hephzibah,True,Home,W,14,13,0.821,13.1,final
-KIPP Atlanta Collegiate,2026-11-27,15,Quarterfinal,Toombs County,True,Away,,17,37,0.075,,upcoming
+KIPP Atlanta Collegiate,2026-11-27,15,Quarterfinal,Toombs County,True,Away,W,33,28,0.075,-20.4,final
+KIPP Atlanta Collegiate,2026-12-04,16,Semifinal,Northeast,True,Home,,27,24,0.573,,upcoming
 Kell,2026-08-19,1,Regular season,McEachern,True,Home,L,10,40,0.338,-8.8,final
 Kell,2026-08-28,2,Regular season,Luella,True,Home,W,51,0,0.96,33.3,final
 Kell,2026-09-04,3,Regular season,Sprayberry,True,Away,W,52,20,0.594,4.2,final
@@ -2271,7 +2290,8 @@ Lee County,2026-10-23,10,Regular season,Tift County,True,Away,W,49,14,0.987,32.3
 Lee County,2026-11-06,12,Regular season,Houston County,True,Home,W,49,7,0.889,17.5,final
 Lee County,2026-11-13,13,Round 1,"Northside, Warner Robins",True,Home,W,55,0,0.999,43.0,final
 Lee County,2026-11-20,14,Round 2,Kell,True,Home,W,35,0,0.974,27.6,final
-Lee County,2026-11-27,15,Quarterfinal,Woodward Academy,True,Home,,39,9,0.981,,upcoming
+Lee County,2026-11-27,15,Quarterfinal,Woodward Academy,True,Home,W,35,20,0.982,29.6,final
+Lee County,2026-12-04,16,Semifinal,Milton,True,Home,,37,20,0.884,,upcoming
 Liberty County,2026-08-21,1,Regular season,Wayne County,True,Away,L,21,24,0.652,8.2,final
 Liberty County,2026-08-28,2,Regular season,Richmond Hill,True,Away,L,7,42,0.116,-22.8,final
 Liberty County,2026-09-04,3,Regular season,"Johnson, Savannah",True,Away,W,43,19,0.74,11.2,final
@@ -2294,7 +2314,8 @@ Lincoln County,2026-10-30,11,Regular season,Warren County,True,Away,W,45,24,0.86
 Lincoln County,2026-11-06,12,Regular season,Lake Oconee Academy,True,Home,W,49,7,0.988,32.5,final
 Lincoln County,2026-11-13,13,Round 1,Irwin County,True,Home,W,21,0,0.987,32.2,final
 Lincoln County,2026-11-20,14,Round 2,Treutlen,True,Home,W,28,0,0.87,16.0,final
-Lincoln County,2026-11-27,15,Quarterfinal,Mitchell County,True,Home,,36,17,0.905,,upcoming
+Lincoln County,2026-11-27,15,Quarterfinal,Mitchell County,True,Home,W,48,12,0.904,18.5,final
+Lincoln County,2026-12-04,16,Semifinal,Bowdon,True,Home,,29,20,0.748,,upcoming
 Lithia Springs,2026-08-21,1,Regular season,Chapel Hill,True,Home,L,27,43,0.603,5.5,final
 Lithia Springs,2026-09-04,3,Regular season,Rockdale County,True,Home,W,26,13,0.078,-26.6,final
 Lithia Springs,2026-09-11,4,Regular season,Banneker,True,Home,W,35,14,0.286,-9.8,final
@@ -2369,6 +2390,7 @@ Lovett,2026-10-23,10,Regular season,Haralson County,True,Home,W,27,3,0.874,16.7,
 Lovett,2026-10-30,11,Regular season,Temple,True,Away,W,55,13,0.811,12.7,final
 Lovett,2026-11-06,12,Regular season,Therrell,True,Home,W,34,6,0.987,31.7,final
 Lovett,2026-11-20,14,Round 2,North Cobb Christian,True,Home,W,17,14,0.58,2.8,final
+Lovett,2026-11-27,15,Quarterfinal,Mount Vernon,True,Home,W,35,0,0.558,2.1,final
 Lowndes,2026-08-21,1,Regular season,Jenkins,True,Home,W,31,6,0.755,14.6,final
 Lowndes,2026-08-28,2,Regular season,Harris County,True,Home,W,38,0,0.99,44.2,final
 Lowndes,2026-09-04,3,Regular season,Lithonia,True,Home,W,22,8,0.851,18.8,final
@@ -2426,7 +2448,7 @@ Macon County,2026-10-30,11,Regular season,"Central, Talbotton",True,Away,W,55,0,
 Macon County,2026-11-06,12,Regular season,Chattahoochee County,True,Away,W,59,12,0.992,34.5,final
 Macon County,2026-11-13,13,Round 1,Early County,True,Home,W,35,7,0.662,6.0,final
 Macon County,2026-11-20,14,Round 2,Portal,True,Home,W,42,14,0.781,11.1,final
-Macon County,2026-11-27,15,Quarterfinal,Johnson County,True,Away,,20,35,0.154,,upcoming
+Macon County,2026-11-27,15,Quarterfinal,Johnson County,True,Away,L,14,55,0.154,-14.4,final
 Madison County,2026-08-21,1,Regular season,Morgan County,True,Away,L,13,28,0.175,-19.8,final
 Madison County,2026-08-28,2,Regular season,Hart County,True,Home,L,12,51,0.302,-9.9,final
 Madison County,2026-09-04,3,Regular season,Franklin County,True,Home,L,14,30,0.137,-19.2,final
@@ -2481,7 +2503,8 @@ Marist,2026-10-30,11,Regular season,Centennial,True,Home,W,50,14,0.98,29.7,final
 Marist,2026-11-06,12,Regular season,St. Pius X,True,Away,W,31,0,0.989,32.9,final
 Marist,2026-11-13,13,Round 1,Cambridge,True,Home,W,37,7,0.963,25.1,final
 Marist,2026-11-20,14,Round 2,Centennial,True,Home,W,31,6,0.987,31.0,final
-Marist,2026-11-27,15,Quarterfinal,Blessed Trinity,True,Away,,21,25,0.379,,upcoming
+Marist,2026-11-27,15,Quarterfinal,Blessed Trinity,True,Away,W,24,17,0.379,-4.3,final
+Marist,2026-12-04,16,Semifinal,Tucker,True,Away,,22,27,0.358,,upcoming
 Mary Persons,2026-08-21,1,Regular season,Jackson,True,Away,W,52,31,0.6,5.4,final
 Mary Persons,2026-08-28,2,Regular season,Jasper County,True,Away,L,22,32,0.74,12.2,final
 Mary Persons,2026-09-04,3,Regular season,Rockmart,True,Home,W,42,21,0.204,-14.4,final
@@ -2494,7 +2517,7 @@ Mary Persons,2026-10-30,11,Regular season,Spalding,True,Away,W,38,14,0.915,19.8,
 Mary Persons,2026-11-06,12,Regular season,Upson-Lee,True,Home,W,43,14,0.996,37.3,final
 Mary Persons,2026-11-13,13,Round 1,North Clayton,True,Home,W,43,36,0.878,16.7,final
 Mary Persons,2026-11-20,14,Round 2,Monroe Area,True,Away,W,41,35,0.301,-7.4,final
-Mary Persons,2026-11-27,15,Quarterfinal,Dougherty,True,Away,,28,26,0.556,,upcoming
+Mary Persons,2026-11-27,15,Quarterfinal,Dougherty,True,Away,L,28,56,0.556,2.0,final
 Mays,2026-08-21,1,Regular season,New Manchester,True,Away,W,19,16,0.262,-13.5,final
 Mays,2026-08-28,2,Regular season,"Northside, Warner Robins",True,Home,W,23,9,0.558,2.8,final
 Mays,2026-09-04,3,Regular season,Pebblebrook,True,Away,W,20,7,0.871,19.8,final
@@ -2633,7 +2656,8 @@ Milton,2026-10-30,11,Regular season,Riverwood,True,Away,W,55,0,1.0,69.4,final
 Milton,2026-11-06,12,Regular season,Roswell,True,Home,W,33,26,0.72,8.4,final
 Milton,2026-11-13,13,Round 1,"Northside, Columbus",True,Home,W,48,6,0.987,32.4,final
 Milton,2026-11-20,14,Round 2,New Manchester,True,Home,W,42,7,0.912,19.3,final
-Milton,2026-11-27,15,Quarterfinal,Gainesville,True,Home,,28,30,0.457,,upcoming
+Milton,2026-11-27,15,Quarterfinal,Gainesville,True,Home,W,49,30,0.457,-1.5,final
+Milton,2026-12-04,16,Semifinal,Lee County,True,Away,,20,37,0.116,,upcoming
 Mitchell County,2026-08-21,1,Regular season,Seminole County,True,Away,W,42,7,0.343,-8.5,final
 Mitchell County,2026-08-28,2,Regular season,Hawkinsville,True,Away,W,30,26,0.72,11.1,final
 Mitchell County,2026-09-04,3,Regular season,Randolph-Clay,True,Home,L,0,30,0.791,14.1,final
@@ -2646,7 +2670,7 @@ Mitchell County,2026-10-30,11,Regular season,Irwin County,True,Home,W,52,44,0.87
 Mitchell County,2026-11-06,12,Regular season,Lanier County,True,Home,W,44,14,0.989,32.8,final
 Mitchell County,2026-11-13,13,Round 1,Miller County,True,Home,W,30,22,0.856,15.0,final
 Mitchell County,2026-11-20,14,Round 2,Trion,True,Away,W,38,27,0.431,-2.5,final
-Mitchell County,2026-11-27,15,Quarterfinal,Lincoln County,True,Away,,17,36,0.095,,upcoming
+Mitchell County,2026-11-27,15,Quarterfinal,Lincoln County,True,Away,L,12,48,0.096,-18.5,final
 Model,2026-08-21,1,Regular season,Walker,True,Away,W,49,13,0.823,19.6,final
 Model,2026-08-28,2,Regular season,Trion,True,Away,W,31,7,0.235,-13.8,final
 Model,2026-09-04,3,Regular season,Chattooga,True,Away,W,42,7,0.851,18.8,final
@@ -2723,6 +2747,7 @@ Mount Vernon,2026-10-16,9,Regular season,Walker,True,Away,W,37,7,1.0,51.4,final
 Mount Vernon,2026-10-30,11,Regular season,Mt. Paran Christian,True,Home,W,47,17,0.992,35.5,final
 Mount Vernon,2026-11-06,12,Regular season,Mt. Pisgah Christian,True,Away,W,53,0,1.0,53.3,final
 Mount Vernon,2026-11-20,14,Round 2,Savannah Christian,True,Home,W,28,17,0.754,9.9,final
+Mount Vernon,2026-11-27,15,Quarterfinal,Lovett,True,Away,L,0,35,0.442,-2.1,final
 Mountain View,2026-08-21,1,Regular season,Discovery,True,Away,W,39,0,0.6,5.4,final
 Mountain View,2026-09-04,3,Regular season,Johns Creek,True,Away,W,36,2,0.951,30.0,final
 Mountain View,2026-09-11,4,Regular season,Morgan County,True,Home,W,35,12,0.183,-15.2,final
@@ -2856,7 +2881,8 @@ Newton,2026-10-30,11,Regular season,Archer,True,Home,W,49,23,0.965,26.1,final
 Newton,2026-11-06,12,Regular season,South Gwinnett,True,Away,W,56,21,0.953,23.9,final
 Newton,2026-11-13,13,Round 1,Collins Hill,True,Home,W,42,15,0.995,36.6,final
 Newton,2026-11-20,14,Round 2,Peachtree Ridge,True,Home,W,44,17,0.992,34.0,final
-Newton,2026-11-27,15,Quarterfinal,Colquitt County,True,Home,,37,25,0.795,,upcoming
+Newton,2026-11-27,15,Quarterfinal,Colquitt County,True,Home,W,41,37,0.796,11.7,final
+Newton,2026-12-04,16,Semifinal,Carrollton,True,Home,,26,37,0.2,,upcoming
 Norcross,2026-08-21,1,Regular season,Mill Creek,True,Home,W,40,16,0.241,-14.9,final
 Norcross,2026-08-28,2,Regular season,West Forsyth,True,Away,L,13,23,0.541,1.9,final
 Norcross,2026-09-11,4,Regular season,North Atlanta,True,Away,W,28,10,0.537,1.6,final
@@ -2936,7 +2962,7 @@ North Gwinnett,2026-10-30,11,Regular season,Norcross,True,Away,W,46,7,0.962,25.6
 North Gwinnett,2026-11-06,12,Regular season,Parkview,True,Home,W,57,55,0.782,11.1,final
 North Gwinnett,2026-11-13,13,Round 1,North Atlanta,True,Home,W,53,28,0.99,33.1,final
 North Gwinnett,2026-11-20,14,Round 2,Westlake,True,Home,W,35,28,0.674,6.4,final
-North Gwinnett,2026-11-27,15,Quarterfinal,Carrollton,True,Away,,20,42,0.064,,upcoming
+North Gwinnett,2026-11-27,15,Quarterfinal,Carrollton,True,Away,L,7,42,0.063,-21.6,final
 North Hall,2026-08-21,1,Regular season,Greater Atlanta Christian,True,Away,L,21,28,0.81,18.5,final
 North Hall,2026-08-28,2,Regular season,Winder-Barrow,True,Home,W,33,28,0.923,27.1,final
 North Hall,2026-09-04,3,Regular season,Cherokee Bluff,True,Away,W,28,27,0.625,5.6,final
@@ -2973,7 +2999,8 @@ North Oconee,2026-10-23,10,Regular season,East Forsyth,True,Away,W,51,7,0.979,29
 North Oconee,2026-10-30,11,Regular season,Jefferson,True,Away,L,17,27,0.687,7.0,final
 North Oconee,2026-11-13,13,Round 1,Dutchtown,True,Home,W,52,6,0.991,34.1,final
 North Oconee,2026-11-20,14,Round 2,Richmond Academy,True,Home,W,42,6,0.898,18.1,final
-North Oconee,2026-11-27,15,Quarterfinal,Benedictine,True,Home,,34,20,0.845,,upcoming
+North Oconee,2026-11-27,15,Quarterfinal,Benedictine,True,Home,W,45,7,0.846,14.3,final
+North Oconee,2026-12-04,16,Semifinal,Cartersville,True,Away,,19,32,0.175,,upcoming
 North Paulding,2026-08-21,1,Regular season,East Paulding,True,Home,L,10,33,0.52,1.1,final
 North Paulding,2026-08-28,2,Regular season,South Paulding,True,Away,W,34,0,0.819,17.3,final
 North Paulding,2026-09-04,3,Regular season,Harrison,True,Home,L,9,12,0.375,-5.4,final
@@ -3007,7 +3034,8 @@ Northeast,2026-10-30,11,Regular season,Pike County,True,Home,W,47,7,0.984,30.9,f
 Northeast,2026-11-06,12,Regular season,Callaway,True,Home,L,24,28,0.891,17.6,final
 Northeast,2026-11-13,13,Round 1,Thomson,True,Home,W,49,28,0.818,13.0,final
 Northeast,2026-11-20,14,Round 2,North Murray,True,Home,W,50,12,0.99,33.2,final
-Northeast,2026-11-27,15,Quarterfinal,Stephens County,True,Home,,34,19,0.846,,upcoming
+Northeast,2026-11-27,15,Quarterfinal,Stephens County,True,Home,W,42,12,0.847,14.4,final
+Northeast,2026-12-04,16,Semifinal,KIPP Atlanta Collegiate,True,Away,,24,27,0.427,,upcoming
 Northgate,2026-08-21,1,Regular season,Archer,True,Home,L,3,35,0.273,-12.8,final
 Northgate,2026-08-28,2,Regular season,New Manchester,True,Away,L,7,23,0.381,-5.8,final
 Northgate,2026-09-04,3,Regular season,Griffin,True,Away,L,3,35,0.194,-15.1,final
@@ -3158,7 +3186,7 @@ Peach County,2026-10-30,11,Regular season,Baldwin,True,Away,W,52,24,0.911,19.4,f
 Peach County,2026-11-06,12,Regular season,Troup County,True,Away,W,52,38,0.485,-0.5,final
 Peach County,2026-11-13,13,Round 1,East Jackson,True,Home,W,49,0,0.998,41.7,final
 Peach County,2026-11-20,14,Round 2,West Laurens,True,Home,W,49,0,0.983,30.2,final
-Peach County,2026-11-27,15,Quarterfinal,"Douglass, Atlanta",True,Home,,38,22,0.867,,upcoming
+Peach County,2026-11-27,15,Quarterfinal,"Douglass, Atlanta",True,Home,L,17,33,0.867,15.7,final
 Peachtree Ridge,2026-08-21,1,Regular season,Lambert,True,Away,W,36,28,0.552,2.8,final
 Peachtree Ridge,2026-08-28,2,Regular season,Shiloh,True,Home,W,17,0,0.634,6.5,final
 Peachtree Ridge,2026-09-04,3,Regular season,Greenville High School,False,Away,W,33,30,,,final
@@ -3236,7 +3264,7 @@ Pierce County,2026-10-30,11,Regular season,Islands,True,Home,W,48,6,1.0,51.1,fin
 Pierce County,2026-11-06,12,Regular season,Appling County,True,Away,L,21,35,0.545,1.6,final
 Pierce County,2026-11-13,13,Round 1,"Westside, Augusta",True,Home,W,41,18,0.929,21.1,final
 Pierce County,2026-11-20,14,Round 2,Hapeville,True,Home,W,42,27,0.779,11.0,final
-Pierce County,2026-11-27,15,Quarterfinal,Appling County,True,Away,,26,27,0.463,,upcoming
+Pierce County,2026-11-27,15,Quarterfinal,Appling County,True,Away,L,13,21,0.462,-1.3,final
 Pike County,2026-08-21,1,Regular season,Taylor County,True,Away,L,17,28,0.364,-7.4,final
 Pike County,2026-08-28,2,Regular season,Fayette County,True,Away,W,29,22,0.839,18.8,final
 Pike County,2026-09-11,4,Regular season,ACE Charter,True,Home,L,21,42,0.26,-10.9,final
@@ -3280,6 +3308,7 @@ Prince Avenue Christian,2026-10-23,10,Regular season,Commerce,True,Home,W,24,9,0
 Prince Avenue Christian,2026-10-30,11,Regular season,Oglethorpe County,True,Away,W,42,7,1.0,61.3,final
 Prince Avenue Christian,2026-11-06,12,Regular season,Rabun County,True,Away,W,42,0,0.976,28.5,final
 Prince Avenue Christian,2026-11-20,14,Round 2,Darlington,True,Home,W,41,7,0.997,38.6,final
+Prince Avenue Christian,2026-11-27,15,Quarterfinal,Westminster,True,Home,W,39,25,0.999,42.3,final
 Providence Christian,2026-08-21,1,Regular season,Loganville Christian Academy,False,Home,W,55,0,,,final
 Providence Christian,2026-08-28,2,Regular season,Social Circle,True,Away,L,28,31,0.051,-34.6,final
 Providence Christian,2026-09-03,3,Regular season,B.E.S.T Academy,True,Away,W,30,6,0.626,5.9,final
@@ -3325,7 +3354,7 @@ Randolph-Clay,2026-10-30,11,Regular season,Terrell County,True,Home,W,28,8,0.998
 Randolph-Clay,2026-11-06,12,Regular season,Pelham,True,Home,W,40,6,0.996,38.2,final
 Randolph-Clay,2026-11-13,13,Round 1,Telfair County,True,Home,W,44,14,0.891,17.7,final
 Randolph-Clay,2026-11-20,14,Round 2,Schley County,True,Home,W,36,28,0.564,2.3,final
-Randolph-Clay,2026-11-27,15,Quarterfinal,Bowdon,True,Home,,21,28,0.315,,upcoming
+Randolph-Clay,2026-11-27,15,Quarterfinal,Bowdon,True,Home,L,14,17,0.314,-6.8,final
 Redan,2026-08-21,1,Regular season,Arabia Mountain,True,Away,L,6,42,0.514,0.7,final
 Redan,2026-08-27,2,Regular season,Stone Mountain,True,Away,W,34,12,0.845,19.3,final
 Redan,2026-09-10,4,Regular season,Druid Hills,True,Home,L,12,34,0.158,-16.9,final
@@ -3433,7 +3462,7 @@ Rockmart,2026-10-30,11,Regular season,LaFayette,True,Home,W,56,10,0.981,30.0,fin
 Rockmart,2026-11-06,12,Regular season,Sonoraville,True,Away,W,63,14,0.998,40.9,final
 Rockmart,2026-11-13,13,Round 1,Washington County,True,Home,W,56,14,0.941,22.5,final
 Rockmart,2026-11-20,14,Round 2,Callaway,True,Home,W,35,19,0.893,17.7,final
-Rockmart,2026-11-27,15,Quarterfinal,Columbia,True,Home,,29,28,0.506,,upcoming
+Rockmart,2026-11-27,15,Quarterfinal,Columbia,True,Home,L,34,39,0.506,0.2,final
 Rome,2026-08-21,1,Regular season,Carrollton,True,Home,L,7,55,0.43,-3.7,final
 Rome,2026-08-28,2,Regular season,Tucker,True,Home,L,14,41,0.738,12.1,final
 Rome,2026-09-11,4,Regular season,Creekview,True,Away,L,7,17,0.469,-1.3,final
@@ -3488,7 +3517,8 @@ Sandy Creek,2026-10-30,11,Regular season,McDonough,True,Home,W,66,0,1.0,51.6,fin
 Sandy Creek,2026-11-06,12,Regular season,"Mt. Zion, Jonesboro",True,Home,W,45,12,0.997,38.9,final
 Sandy Creek,2026-11-13,13,Round 1,"Heritage, Catoosa",True,Home,W,56,0,0.998,42.1,final
 Sandy Creek,2026-11-20,14,Round 2,North Hall,True,Home,W,56,17,0.94,22.2,final
-Sandy Creek,2026-11-27,15,Quarterfinal,Cairo,True,Home,,32,23,0.742,,upcoming
+Sandy Creek,2026-11-27,15,Quarterfinal,Cairo,True,Home,W,26,0,0.742,9.2,final
+Sandy Creek,2026-12-04,16,Semifinal,"Douglass, Atlanta",True,Home,,32,19,0.824,,upcoming
 Savannah,2026-08-21,1,Regular season,"Johnson, Savannah",True,Home,L,6,20,0.543,2.3,final
 Savannah,2026-08-27,2,Regular season,Islands,True,Away,L,0,18,0.364,-6.6,final
 Savannah,2026-09-04,3,Regular season,Appling County,True,Away,L,0,49,0.005,-47.0,final
@@ -3801,7 +3831,7 @@ Stephens County,2026-10-30,11,Regular season,Elbert County,True,Away,W,33,17,0.5
 Stephens County,2026-11-06,12,Regular season,Morgan County,True,Home,W,35,26,0.81,12.6,final
 Stephens County,2026-11-13,13,Round 1,Crisp County,True,Home,W,35,23,0.562,2.3,final
 Stephens County,2026-11-20,14,Round 2,Hart County,True,Away,W,35,34,0.241,-9.8,final
-Stephens County,2026-11-27,15,Quarterfinal,Northeast,True,Away,,19,34,0.154,,upcoming
+Stephens County,2026-11-27,15,Quarterfinal,Northeast,True,Away,L,12,42,0.153,-14.4,final
 Stephenson,2026-08-22,1,Regular season,Southwest DeKalb,True,Home,W,29,7,0.427,-3.9,final
 Stephenson,2026-08-28,2,Regular season,Decatur,True,Home,W,50,0,0.951,31.5,final
 Stephenson,2026-09-04,3,Regular season,Tucker,True,Away,L,14,21,0.663,7.4,final
@@ -3814,7 +3844,7 @@ Stephenson,2026-10-23,10,Regular season,Westminster,True,Away,W,55,0,0.995,37.4,
 Stephenson,2026-10-30,11,Regular season,North Springs,True,Home,W,60,7,1.0,48.4,final
 Stephenson,2026-11-13,13,Round 1,New Hampstead,True,Home,W,45,22,0.964,25.7,final
 Stephenson,2026-11-20,14,Round 2,Calhoun,True,Home,W,41,10,0.817,12.8,final
-Stephenson,2026-11-27,15,Quarterfinal,Troup County,True,Away,,23,34,0.22,,upcoming
+Stephenson,2026-11-27,15,Quarterfinal,Troup County,True,Away,L,0,35,0.219,-10.9,final
 Stockbridge,2026-08-28,2,Regular season,North Oconee,True,Away,L,24,38,0.325,-9.1,final
 Stockbridge,2026-09-04,3,Regular season,Dutchtown,True,Home,W,41,16,0.792,14.8,final
 Stockbridge,2026-09-11,4,Regular season,Arabia Mountain,True,Home,W,47,6,0.987,37.5,final
@@ -3859,7 +3889,8 @@ Swainsboro,2026-10-30,11,Regular season,Dodge County,True,Away,W,52,13,0.263,-9.
 Swainsboro,2026-11-06,12,Regular season,Vidalia,True,Home,W,36,0,0.94,22.2,final
 Swainsboro,2026-11-13,13,Round 1,Screven County,True,Home,W,31,6,0.859,15.4,final
 Swainsboro,2026-11-20,14,Round 2,Dublin,True,Away,W,13,7,0.149,-14.6,final
-Swainsboro,2026-11-27,15,Quarterfinal,Jeff Davis,True,Away,,21,27,0.345,,upcoming
+Swainsboro,2026-11-27,15,Quarterfinal,Jeff Davis,True,Away,W,14,7,0.346,-5.6,final
+Swainsboro,2026-12-04,16,Semifinal,Heard County,True,Away,,21,32,0.21,,upcoming
 Tattnall County,2026-08-28,2,Regular season,Windsor Forest,True,Home,L,21,31,0.492,-0.4,final
 Tattnall County,2026-09-04,3,Regular season,Treutlen,True,Home,L,12,41,0.238,-13.4,final
 Tattnall County,2026-09-11,4,Regular season,Savannah,True,Home,W,31,0,0.819,15.4,final
@@ -3882,7 +3913,7 @@ Taylor County,2026-10-30,11,Regular season,Marion County,True,Home,W,74,19,0.991
 Taylor County,2026-11-06,12,Regular season,Crawford County,True,Home,W,48,0,1.0,57.9,final
 Taylor County,2026-11-13,13,Round 1,Seminole County,True,Home,W,38,14,0.946,23.2,final
 Taylor County,2026-11-20,14,Round 2,Warren County,True,Home,W,36,20,0.869,15.9,final
-Taylor County,2026-11-27,15,Quarterfinal,Emanuel County Institute,True,Home,,29,26,0.579,,upcoming
+Taylor County,2026-11-27,15,Quarterfinal,Emanuel County Institute,True,Home,L,20,27,0.58,2.8,final
 Telfair County,2026-08-21,1,Regular season,Montgomery County,True,Home,L,15,22,0.743,13.8,final
 Telfair County,2026-09-04,3,Regular season,Atkinson County,True,Home,W,23,9,0.428,-3.4,final
 Telfair County,2026-09-11,4,Regular season,Portal,True,Away,L,28,49,0.548,2.0,final
@@ -3937,7 +3968,8 @@ Thomas County Central,2026-10-30,11,Regular season,Coffee,True,Home,W,26,7,0.959
 Thomas County Central,2026-11-05,12,Regular season,"Northside, Warner Robins",True,Away,W,52,7,1.0,51.5,final
 Thomas County Central,2026-11-13,13,Round 1,Veterans,True,Home,W,56,6,1.0,59.6,final
 Thomas County Central,2026-11-20,14,Round 2,Roswell,True,Home,W,42,7,0.994,35.8,final
-Thomas County Central,2026-11-27,15,Quarterfinal,Creekside,True,Home,,33,28,0.637,,upcoming
+Thomas County Central,2026-11-27,15,Quarterfinal,Creekside,True,Home,W,48,14,0.638,5.0,final
+Thomas County Central,2026-12-04,16,Semifinal,Coffee,True,Home,,36,11,0.962,,upcoming
 Thomasville,2026-08-21,1,Regular season,Cairo,True,Away,L,14,36,0.656,8.5,final
 Thomasville,2026-08-28,2,Regular season,Bainbridge,True,Home,W,45,21,0.81,16.7,final
 Thomasville,2026-09-11,4,Regular season,Worth County,True,Home,W,30,16,0.397,-4.5,final
@@ -3984,7 +4016,7 @@ Toombs County,2026-10-30,11,Regular season,Appling County,True,Home,L,7,11,0.97,
 Toombs County,2026-11-06,12,Regular season,Tattnall County,True,Away,W,49,3,1.0,58.2,final
 Toombs County,2026-11-13,13,Round 1,Temple,True,Home,W,88,0,1.0,48.6,final
 Toombs County,2026-11-20,14,Round 2,"Carver, Columbus",True,Home,W,35,16,0.985,30.8,final
-Toombs County,2026-11-27,15,Quarterfinal,KIPP Atlanta Collegiate,True,Home,,37,17,0.925,,upcoming
+Toombs County,2026-11-27,15,Quarterfinal,KIPP Atlanta Collegiate,True,Home,L,28,33,0.925,20.4,final
 Towers,2026-08-21,1,Regular season,Cooper Basin,False,Home,W,30,7,,,final
 Towers,2026-08-27,2,Regular season,B.E.S.T Academy,True,Home,L,7,41,0.759,14.2,final
 Towers,2026-09-03,3,Regular season,McNair,True,Home,L,10,37,0.199,-15.3,final
@@ -4061,7 +4093,8 @@ Troup County,2026-10-30,11,Regular season,Howard,True,Away,W,42,14,0.989,33.1,fi
 Troup County,2026-11-06,12,Regular season,Peach County,True,Home,L,38,52,0.515,0.5,final
 Troup County,2026-11-13,13,Round 1,"Mt. Zion, Jonesboro",True,Home,W,69,7,0.995,37.3,final
 Troup County,2026-11-20,14,Round 2,White County,True,Home,W,60,6,0.998,42.1,final
-Troup County,2026-11-27,15,Quarterfinal,Stephenson,True,Home,,34,23,0.78,,upcoming
+Troup County,2026-11-27,15,Quarterfinal,Stephenson,True,Home,W,35,0,0.781,10.9,final
+Troup County,2026-12-04,16,Semifinal,Dougherty,True,Home,,40,17,0.952,,upcoming
 Tucker,2026-08-22,1,Regular season,Columbia,True,Away,W,35,26,0.599,5.3,final
 Tucker,2026-08-28,2,Regular season,Rome,True,Away,W,41,14,0.262,-12.1,final
 Tucker,2026-09-04,3,Regular season,Stephenson,True,Home,W,21,14,0.337,-7.4,final
@@ -4074,7 +4107,8 @@ Tucker,2026-10-30,11,Regular season,Lithonia,True,Home,L,21,27,0.738,9.2,final
 Tucker,2026-11-06,12,Regular season,Mays,True,Away,W,28,0,0.821,13.2,final
 Tucker,2026-11-13,13,Round 1,Southwest DeKalb,True,Home,W,21,17,0.773,10.6,final
 Tucker,2026-11-20,14,Round 2,LaGrange,True,Home,W,50,14,0.504,0.1,final
-Tucker,2026-11-27,15,Quarterfinal,Dalton,True,Away,,30,27,0.584,,upcoming
+Tucker,2026-11-27,15,Quarterfinal,Dalton,True,Away,W,55,14,0.585,3.0,final
+Tucker,2026-12-04,16,Semifinal,Marist,True,Home,,27,22,0.642,,upcoming
 Turner County,2026-08-21,1,Regular season,Schley County,True,Home,L,26,41,0.355,-7.8,final
 Turner County,2026-08-28,2,Regular season,Randolph-Clay,True,Away,L,27,40,0.233,-13.9,final
 Turner County,2026-09-04,3,Regular season,Tiftarea Academy,False,Away,L,0,21,,,final
@@ -4148,7 +4182,7 @@ Valdosta,2026-10-30,11,Regular season,Lowndes,True,Away,L,31,32,0.785,11.7,final
 Valdosta,2026-11-06,12,Regular season,Richmond Hill,True,Home,W,49,12,0.99,33.9,final
 Valdosta,2026-11-13,13,Round 1,West Forsyth,True,Home,W,63,7,1.0,48.9,final
 Valdosta,2026-11-20,14,Round 2,East Coweta,True,Home,W,38,31,0.951,23.5,final
-Valdosta,2026-11-27,15,Quarterfinal,Buford,True,Home,,30,28,0.567,,upcoming
+Valdosta,2026-11-27,15,Quarterfinal,Buford,True,Home,L,9,26,0.567,2.4,final
 Veterans,2026-08-21,1,Regular season,Warner Robins,True,Home,L,23,34,0.374,-6.8,final
 Veterans,2026-08-28,2,Regular season,Trinity Christian,True,Away,W,35,31,0.137,-20.8,final
 Veterans,2026-09-11,4,Regular season,Forsyth Central,True,Away,W,22,6,0.79,13.6,final
@@ -4364,6 +4398,7 @@ Westminster,2026-11-06,12,Regular season,Greater Atlanta Christian,True,Away,L,1
 Westminster,2026-11-13,13,Round 1,Calvary Day School,True,Away,L,0,52,0.0,-49.8,final
 Westminster,2026-11-13,13,Round 1,Mt. Paran Christian,True,Home,W,44,14,0.652,5.7,final
 Westminster,2026-11-20,14,Round 2,Calvary Day School,True,Home,W,55,34,0.001,-44.7,final
+Westminster,2026-11-27,15,Quarterfinal,Prince Avenue Christian,True,Away,L,25,39,0.001,-42.3,final
 Westover,2026-08-21,1,Regular season,Kings Ridge,True,Home,W,30,12,0.803,18.0,final
 Westover,2026-08-28,2,Regular season,Seminole County,True,Home,W,34,0,0.855,20.1,final
 Westover,2026-09-04,3,Regular season,Columbus,True,Away,W,49,8,0.908,23.2,final
@@ -4441,6 +4476,7 @@ Whitefield Academy,2026-10-29,11,Regular season,Washington,True,Away,W,49,0,0.99
 Whitefield Academy,2026-11-06,12,Regular season,Trinity Christian,True,Away,W,56,44,0.717,8.2,final
 Whitefield Academy,2026-11-13,13,Round 1,Mt. Pisgah Christian,True,Home,W,63,6,1.0,59.1,final
 Whitefield Academy,2026-11-20,14,Round 2,Fellowship Christian,True,Home,W,41,10,0.819,12.9,final
+Whitefield Academy,2026-11-27,15,Quarterfinal,Holy Innocents,True,Away,L,37,44,0.182,-12.8,final
 Whitewater,2026-08-21,1,Regular season,McDonough,True,Away,W,57,8,0.58,4.3,final
 Whitewater,2026-08-28,2,Regular season,McIntosh,True,Away,W,14,0,0.815,17.0,final
 Whitewater,2026-09-04,3,Regular season,Callaway,True,Home,W,30,20,0.751,11.8,final
@@ -4535,7 +4571,7 @@ Woodward Academy,2026-10-30,11,Regular season,Lovejoy,True,Home,W,28,14,0.785,11
 Woodward Academy,2026-11-06,12,Regular season,Creekside,True,Away,L,21,56,0.004,-38.6,final
 Woodward Academy,2026-11-13,13,Round 1,Hughes,True,Away,W,24,21,0.037,-25.2,final
 Woodward Academy,2026-11-20,14,Round 2,Sequoyah,True,Away,W,31,24,0.041,-24.9,final
-Woodward Academy,2026-11-27,15,Quarterfinal,Lee County,True,Away,,9,39,0.019,,upcoming
+Woodward Academy,2026-11-27,15,Quarterfinal,Lee County,True,Away,L,20,35,0.018,-29.6,final
 Worth County,2026-08-21,1,Regular season,Brooks County,True,Home,W,49,35,0.759,14.9,final
 Worth County,2026-09-04,3,Regular season,Early County,True,Away,W,31,0,0.877,21.8,final
 Worth County,2026-09-11,4,Regular season,Thomasville,True,Away,L,16,30,0.603,4.5,final
